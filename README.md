@@ -2,6 +2,12 @@
 
 # Sphragis
 
+> This repository is only the profile page. The code is in [sphragis-chain](https://github.com/SphragisQuantum/sphragis-chain)
+> (node, miner, wallet), [sphragis-wallet](https://github.com/SphragisQuantum/sphragis-wallet),
+> [sphragis-bridge](https://github.com/SphragisQuantum/sphragis-bridge) and
+> [sphragis-verifier](https://github.com/SphragisQuantum/sphragis-verifier) (Rust). Not related to other projects named
+> Sphragis on GitHub; this one lives at [sphragis.sbs](https://sphragis.sbs).
+
 Sphragis is a post-quantum, proof-of-work layer 1 blockchain. Anyone can mine it. Every payment needs two signatures
 built on different maths, **ML-DSA-65** and **SLH-DSA-SHA2-128s**, and both must be valid.
 
